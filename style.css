@@ -1,0 +1,71 @@
+ *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+.container{
+background-color:rgb(119, 163, 119) ;
+text-align: center;
+
+}
+
+.container ul{
+    display: inline-flex;
+    list-style: none;
+
+
+}
+.container ul li{
+    width: 200px;
+    margin: 5px;
+    padding: 10px;
+
+}
+.container ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+
+}
+
+.container ul li:hover{
+     background-color: rgb(157, 157, 213);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.submenu-1{
+    display: none;
+
+}
+.container ul li:hover .submenu-1{
+    display: block;
+    position: absolute;
+    background-color:rgb(119, 163, 119) ;
+    top: 45px;
+    margin-left: -10px;
+    border-radius: 10px;
+
+
+}
+.container ul li:hover .submenu-1 ul{
+    display: block;
+    width: 200px;
+}
+.container ul li:hover .submenu-1 ul li:hover{
+    width: 190px;
+    background-color: rgb(157, 157, 213);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.submenu-2{
+    display: none;
+}
+.submenu-1 ul li:hover .submenu-2{
+    display: block;
+    position: absolute;
+    margin-left: 185px;
+      background-color:rgb(119, 163, 119) ;
+      border-radius: 2px;
+      margin-top: -30px;
+}
